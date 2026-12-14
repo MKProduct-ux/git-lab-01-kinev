@@ -1,2 +1,2 @@
 Console.WriteLine("StudyFlow");
-Console.WriteLine("Student task planner");
+Console.WriteLine("StudyFlow academic planner");
